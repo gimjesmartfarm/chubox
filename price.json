@@ -7,7 +7,7 @@
   "itemName": "부추",
   "variety": "일반부추",
   "auctionAt": "2026-12-24 06:16:03",
-  "updatedAt": "2026-12-25T12:30:29+09:00",
+  "updatedAt": "2026-12-26T06:00:38+09:00",
   "history": [
     {
       "date": "2026-12-15",
@@ -40,16 +40,16 @@
   ],
   "regions": {
     "광주": {
-      "date": "2026-12-25",
-      "maxPrice4kg": 29000,
-      "minPrice4kg": 18000,
-      "kg": 1660
+      "date": "2026-12-26",
+      "maxPrice4kg": 32000,
+      "minPrice4kg": 20500,
+      "kg": 1664
     },
     "전주": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "maxPrice4kg": 38000,
-      "minPrice4kg": 3000,
-      "kg": 420
+      "minPrice4kg": 6000,
+      "kg": 776
     },
     "익산": {
       "date": "2026-12-24",
